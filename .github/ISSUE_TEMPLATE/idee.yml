@@ -1,0 +1,19 @@
+name: Idée
+description: Proposer une évolution
+labels: [idée]
+body:
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Le problème
+      description: Ce qui coince aujourd'hui, avant toute solution.
+    validations:
+      required: true
+  - type: textarea
+    id: piste
+    attributes:
+      label: Piste envisagée
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Ce qui a été écarté et pourquoi

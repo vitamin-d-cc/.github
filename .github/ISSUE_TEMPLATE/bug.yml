@@ -1,0 +1,27 @@
+name: Bug
+description: Signaler un comportement incorrect
+labels: [bug]
+body:
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Comportement attendu
+    validations:
+      required: true
+  - type: textarea
+    id: observe
+    attributes:
+      label: Comportement observé
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Étapes de reproduction
+      description: La suite minimale d'actions qui provoque le problème.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version ou commit
