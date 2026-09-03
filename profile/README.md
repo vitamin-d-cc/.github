@@ -26,7 +26,7 @@ spell crafting.
 Books about organisations, management and the actual conditions of work,
 written from a practitioner's seat. LaTeX and EPUB, built by CI.
 
-### [Watch](https://vitamin-d.cc) — mechanical watches born from a life story
+### Watch — mechanical watches born from a life story
 Coming later.
 
 ---
