@@ -1,12 +1,15 @@
 <h1 align="center">Vitamin D</h1>
 
-<p align="center"><em>Independent projects, built properly.</em></p>
+<p align="center"><em>Digital vitamins, shared for the joy of it.</em></p>
 
 ## What this is
 
-Five families of projects, each hosted on its own GitHub organization. None of them depend on a cloud, an account or a subscription. Each does one thing, on your machine, and belongs to you.
+Vitamin D is Kevin Delfour's personal initiative. Apps, tools, games and books,
+made in his spare time and gathered here for whoever needs them — because
+sharing feels good. No association, no startup: just the wish to help, one
+vitamin at a time.
 
-vitamin-d.cc will soon unite these divisions into a single portal.
+Five families of projects, each on its own GitHub organization.
 
 ### [Exec](https://github.com/exec-d) — apps that do one useful thing
 Mobile apps built on French open data and on the plain need to know something:
@@ -18,20 +21,24 @@ Small, sharp Rust and Dart tools: a local system watcher, a desktop intrusion
 guard, a repository auditor, a TUI for everything Claude Code leaves behind.
 All local. No telemetry.
 
-### [Arcade](https://github.com/arcade-d) — games built for the pleasure of it
-Flutter and Flame: a neon Asteroids, a Populous tribute, an action-RPG with
-spell crafting.
+### [Arcade](https://github.com/arcade-d) — games made for the fun of it
+Flutter and Flame games, distributed through the Vitamin D store like
+everything else.
 
-### [Edition](https://github.com/story-d) — essays on work
+### [Edition](https://github.com/story-d) — books on work
 Books about organisations, management and the actual conditions of work,
-written from a practitioner's seat. LaTeX and EPUB, built by CI.
+written from the field. LaTeX and EPUB, built by CI.
 
-### Watch — mechanical watches born from a life story
-Coming later.
+### Incubator — explorations that aren't a product yet
+Prototypes and research, shared as they grow.
+
+### Coming next
+Learning apps.
 
 ---
 
 <p align="center">
-  vitamin-d.cc ·
-  Projects by <a href="https://kevin.delfour.co">Kevin Delfour</a>
+  <a href="https://vitamin-d.cc">vitamin-d.cc</a> ·
+  A personal initiative by <a href="https://kevin.delfour.co">Kevin Delfour</a> ·
+  More Vitamin D soon.
 </p>
